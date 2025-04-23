@@ -11,4 +11,4 @@ An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/
 This current implementation measures pH and Electrical conductivity to determine the ideal solution for plants or anything else. It then provides feedback with peristaltic pumps to the system to adjust the E.C. with water soluble fertilizer and pH with acid or base to be within the set range from the website https://roboticsensingproject.org/ It also measures ambient temperature and humidity and records all measurements on graphs on the website. The data can be exported as a CSV or visualized on the website.
 It has been graphed separately on excel here:
 
- 
+Improvements and analysis: GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the gpios would alter the boot state and cause problem because they were not high or low like they should have been at the time of programmig.
