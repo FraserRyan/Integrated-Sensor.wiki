@@ -17,7 +17,7 @@ Below is a 24 hour graph of the relevant parameters: at this time the sensor was
 
 ![24hourgraphs2025-04-24 064644](https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab)
 
-#Improvements and analysis: 
+# Improvements and analysis: 
 GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the gpios would alter the boot state and cause problem because they were not high or low like they should have been at the time of programmig.
 
-//Todo
+[// ADD picture of basil in bucket connected to system]: #
