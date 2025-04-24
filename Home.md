@@ -13,4 +13,6 @@ It has been graphed separately on excel here:
 
 Improvements and analysis: GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the gpios would alter the boot state and cause problem because they were not high or low like they should have been at the time of programmig.
 
+Below is a 24 hour graph of the relevant parameters: at this time the sensor was in a garage in a bucket of tap water with 3 basil plants with well developed roots. Transient events like turning the device on and off could have triggered erratic pH readings or perhaps the change if the plants roots or temperature could have caused a true variance in pH. I hope to understand more about these trends by observing more data over time.
+
 ![24hourgraphs2025-04-24 064644](https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab)
