@@ -56,6 +56,3 @@ https://www.youtube.com/watch?v=KWIzhbQaZZk
 [// ADD related projects or future goals]: #
 [// ADD example pH EC recommendations for basil or explanations for people who may not know]: #
 [// Add PCB layout files]: #
-[// <div align="center">
-  <img src="https://github.com/user-attachments/assets/87063204-76df-451c-9301-15f16cccaab8" alt="Populated PCB" />
-</div>]: #
