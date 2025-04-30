@@ -49,8 +49,8 @@ https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/
 
 
 
-
-# Hardware Improvements and Analysis 
+# Improvements and Analysis 
+## Hardware 
 - GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the GPIOs would alter the boot state and cause problem because they were not high or low like they should have been at the time of programming. 
 - There are two analog to digital converter channels and one of them is not recommended to be used in tandem with WIFI ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
 - This is a 4 layer board with lots of ground pour, I used thermal relief but underestimated the ground pours influence when performing rework or installing components. This meant significant amount of heat needed to be applied to add or rework delicate components like the USBC connector. Less ground pour or more thermal relief is highly important.
@@ -66,7 +66,7 @@ https://www.adafruit.com/product/945
 https://www.adafruit.com/product/5444
 - It was great I got a mix of MCUs with on board PCBs and external adapters so I did not have to rely on the connectors to begin connecting to WIFI and testing code.
 
-# Software Improvements and Analysis 
+## Software
 - The ESP32 has two cores and uses an RTOS. I implementing tasks to handle the display and read sensors in parallel. Occasionally the tasks would conflict and the LCD would become corrupted. I opted to clean the function calls and revert to one loop and core running all tasks and used global variables and parameters to store sensor values which were passed to the display function. The tasks are more optimal and allow the user to control priority and offer much more flexibility.
 - Preprocessor Directives like #IFDEF were sometimes used backwards and many of the directives were overly defined or not optimized.
 - Debugging Serial print statements make the code slower but make debugging much easier. Reliable preprocessor Directives would have made this much easier to toggle on and off when compiling. 
