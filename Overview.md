@@ -19,13 +19,12 @@
 - This is the bare board I received from JLCPCB after stenciling the solder paste before placing the 200+ components.
 
 
-An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html would be a functional substitute.
+- An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html would be a functional substitute.
 
 - This implementation measures pH and conductivity to create the ideal solution for plants or anything else. It then provides feedback with peristaltic pumps to the system to adjust the fertilizer level and pH with acid or base to be within the set range from the website https://roboticsensingproject.org/ It also measures ambient temperature and humidity and records all measurements on graphs on the website. The data can be exported as a CSV or visualized on the website.
 It has been graphed separately on excel here:
 
-- 24 hour graph of the relevant parameters: at this time the sensor was in a garage in a bucket of tap water with 3 basil plants with well developed roots. Transient events like turning the device on and off could have triggered erratic pH readings or perhaps the change if the plants roots or temperature could have caused a true variance in pH. I hope to understand more about these trends by observing more data over time.
-
+- At this time the sensor was adjusting tap water with 3 basil plants with well developed roots. I hope to understand these trends by observing more data over time.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab" alt="24 Hour Graphs" />
