@@ -34,7 +34,7 @@ https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/
 </div>
 
 # Cost $:
-The cost of the project mainly consists of the custom PCBs and high accuracy sensors. The links and prices are below 
+- The cost of the project mainly consists of the custom PCBs and high accuracy sensors.
  
 | Quantity | Description                        | Price   | Shipping | Total    | Link                                                                                   |
 |----------|------------------------------------|---------|----------|----------|----------------------------------------------------------------------------------------|
@@ -55,4 +55,4 @@ The cost of the project mainly consists of the custom PCBs and high accuracy sen
 - There are two analog to digital converter channels and one of them is not recommended to be used in tandem with WIFI ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
 
 
-[// ADD picture of basil in bucket connected to system]: #
+[// ADD related projects or future goals]: #
