@@ -1,6 +1,6 @@
 # Integrated Sensor Wiki
+- Have you ever wanted to monitor and automate fertilizer for irrigation or salinity levels in a pool?
 - Here you will find all the information about this real time sensor project created to measure and adjust water conditions. It uses the ESP32-S3-Mini-1 on a custom PCB.
-
 # Populated PCB
 ![20250329-807A7391](https://github.com/user-attachments/assets/8f6e7327-5ab0-4a35-aad9-3b3d55681430)
 - These are the boards after reflow and rework. All 5 boards worked.
@@ -17,7 +17,6 @@
 </div>
 
 - This is the bare board I received from JLCPCB after stenciling the solder paste before placing the 200+ components.
-
 
 - An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html would be a functional substitute.
 
