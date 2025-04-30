@@ -53,6 +53,14 @@ https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/
 # Improvements and Analysis 
 - GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the GPIOs would alter the boot state and cause problem because they were not high or low like they should have been at the time of programming. 
 - There are two analog to digital converter channels and one of them is not recommended to be used in tandem with WIFI ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
+- This is a 4 layer board with lots of ground pour, I used thermal relief but underestimated the ground pours influence when performing rework or installing components. This meant significant amount of heat needed to be applied to add or rework delicate components like the USBC connector. Less ground pour or more thermal relief is highly important.
+- I followed a reference video below for the MCU but laid out many parts of the board on my own, next time I would have ordered the reference design board before altering the design to have a good reference and understanding of the MCU and peripherals software bring up and USB to serial convertor. This would have been a big advantage but I thought did not have the time or money. Overall this could have improved the money I spent on the rest of the board because entire peripherals not functioning required hours of rework and debugging to overall abandon and use off the shelf USB to serial convertor.
+This was a reliable programmer and I should have focused on making the design more modular supporting external components more if internal components failed.
+
+https://www.amazon.com/HiLetgo-CP2102-Converter-Adapter-Downloader/dp/B00LODGRV8
+# Related projects
+- Thank you Robert Fernec for the awesome ESP32 tutorial I used to lay out the MCU and peripherals. I highly recommend his tutorials. 
+https://www.youtube.com/watch?v=KWIzhbQaZZk
 
 
 [// ADD related projects or future goals]: #
