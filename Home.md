@@ -22,4 +22,9 @@ Below is a 24 hour graph of the relevant parameters: at this time the sensor was
 - GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the gpios would alter the boot state and cause problem because they were not high or low like they should have been at the time of programmig. 
 - There are two analog to digital converter channels and one of them is not reccommended to be used in tandem with wifi ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
 
+# Waterproofing Hardware
+![SensorBox](https://github.com/user-attachments/assets/f9012133-a5c5-4e14-acfb-26972537a012)
+- I choose to put the electronics in this junction box so they could withstand the environment. I used conduit with cotton balls to make a crude filter to the outside environment, the humidity inside the box is still high.
+https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/B08B5QN2LS
+
 [// ADD picture of basil in bucket connected to system]: #
