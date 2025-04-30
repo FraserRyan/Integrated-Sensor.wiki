@@ -1,4 +1,4 @@
-# Improvements and Analysis 
+# Analysis 
 ## Hardware 
 - GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the GPIOs would alter the boot state and cause problem because they were not high or low like they should have been at the time of programming. 
 - There are two analog to digital converter channels and one of them is not recommended to be used in tandem with WIFI ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
