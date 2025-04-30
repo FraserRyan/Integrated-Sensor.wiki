@@ -1,4 +1,4 @@
-# Integrated-Sensor Wiki
+# Integrated Sensor Wiki
 - Here you will find all the information about this real time sensor project!
 - This project was created to measure relevant water and ambient environmental conditions. It uses the ESP32S3 on a custom PCB. (not required)
 <div align="center">
