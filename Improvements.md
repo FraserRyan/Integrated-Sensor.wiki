@@ -14,6 +14,7 @@ https://www.amazon.com/HiLetgo-CP2102-Converter-Adapter-Downloader/dp/B00LODGRV8
 https://www.adafruit.com/product/945
 https://www.adafruit.com/product/5444
 - It was great I got a mix of MCUs with on board PCBs and external adapters so I did not have to rely on the connectors to begin connecting to WIFI and testing code.
+- Optoisolators could be used to isolate the analog measurements from any outside signals which may corrupt it.
 
 ## Software
 - The ESP32 has two cores and uses an RTOS. I implementing tasks to handle the display and read sensors in parallel. Occasionally the tasks would conflict and the LCD would become corrupted. I opted to clean the function calls and revert to one loop and core running all tasks and used global variables and parameters to store sensor values which were passed to the display function. The tasks are more optimal and allow the user to control priority and offer much more flexibility.
