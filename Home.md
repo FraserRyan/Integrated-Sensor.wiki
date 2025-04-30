@@ -1,9 +1,19 @@
 # Integrated Sensor Wiki
 - Here you will find all the information about this real time sensor project!
 - This project was created to measure relevant water and ambient environmental conditions. It uses the ESP32S3 on a custom PCB. (not required)
+# Altium PCB layout
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/cefbe816-f7fa-48b2-8a3d-396ca63c6573" alt="CustomPCB" />
 </div>
+
+# Populated PCB
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/87063204-76df-451c-9301-15f16cccaab8" alt="Populated PCB" />
+</div>
+
+![20250329-807A7391](https://github.com/user-attachments/assets/8f6e7327-5ab0-4a35-aad9-3b3d55681430)
+
 
 
 An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html would be a fine substitute.
@@ -73,6 +83,12 @@ https://www.adafruit.com/product/5444
 - PlatformIO and the Arduino Framework were used to make this project. The ESP-IDF would be more optimal but not all libraries have been adapted and I was not familiar with ESP-IDF.
 - The sensor values are sent according to an interval time. If the values are the same for a period two periods of time it may not be necessary to send this data because the values could be interpolated.
 
+# 3D printing
+I used my Ender 3 to print many prototypes I designed in Fusion 360.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f70208ca-547e-4f1b-9ab5-39163c1605a8" alt="3D Printer" />
+</div>
 
 # Related projects
 - Thank you Robert Fernec for the awesome ESP32 tutorial I used to lay out the MCU and peripherals. I highly recommend his tutorials. 
@@ -80,3 +96,4 @@ https://www.youtube.com/watch?v=KWIzhbQaZZk
 
 
 [// ADD related projects or future goals]: #
+[// ADD example pH EC recommendations for basil or explanations for people who may not know]: #
