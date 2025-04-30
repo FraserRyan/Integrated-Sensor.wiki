@@ -90,13 +90,6 @@ https://www.adafruit.com/product/5444
 - PlatformIO and the Arduino Framework were used to make this project. The ESP-IDF would be more optimal but not all libraries have been adapted and I was not familiar with ESP-IDF.
 - The sensor values are sent according to an interval time. If the values are the same for a period two periods of time it may not be necessary to send this data because the values could be interpolated.
 
-# 3D printing
-I used my Ender 3 to print many prototypes I designed in Fusion 360.
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/f70208ca-547e-4f1b-9ab5-39163c1605a8" alt="3D Printer" />
-</div>
-
 # Related projects
 - Thank you Robert Fernec for the awesome ESP32 tutorial I used to lay out the MCU and peripherals. I highly recommend his tutorials. 
 https://www.youtube.com/watch?v=KWIzhbQaZZk
