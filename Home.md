@@ -28,4 +28,8 @@ Below is a 24 hour graph of the relevant parameters: at this time the sensor was
 
 https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/B08B5QN2LS
 
+- As a proof of concept I used basil in a 5 gallon bucket to demonstrate the system dosing and see if it would be safe for real plants.
+
+![HydroBasil](https://github.com/user-attachments/assets/0ae3887c-79bc-4a3a-949e-2768e1589ec5)
+
 [// ADD picture of basil in bucket connected to system]: #
