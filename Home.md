@@ -1,6 +1,6 @@
 # Welcome to the Integrated-Sensor wiki!
 
-This project was created to measure relevant water and ambient environmental conditions. It uses the ESP32S3 on a custom PCB. (not required)
+- This project was created to measure relevant water and ambient environmental conditions. It uses the ESP32S3 on a custom PCB. (not required)
 <div align="center">
   <img src="https://github.com/user-attachments/assets/cefbe816-f7fa-48b2-8a3d-396ca63c6573" alt="CustomPCB" />
 </div>
@@ -33,8 +33,26 @@ https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/
   <img src="https://github.com/user-attachments/assets/0ae3887c-79bc-4a3a-949e-2768e1589ec5" alt="Basil in System" />
 </div>
 
+# Cost $:
+The cost of the project mainly consists of the custom PCBs and high accuracy sensors. The links and prices are below 
+ 
+| Quantity | Description                        | Price   | Shipping | Total    | Link                                                                                   |
+|----------|------------------------------------|---------|----------|----------|----------------------------------------------------------------------------------------|
+| 1        | Bare PCBs + Stencil             | 18.41   | 33.65    | $52.06   | [JLCPCB](https://jlcpcb.com/user-center/orderDetails/)                                 |
+| 1        | Mini Conductivity Kit              | 179.99  | 10.95    | $190.94  | [Atlas Scientific](https://atlas-scientific.com/kits/mini-conductivity-k-1-0-kit/)     |
+| 1        | Components for PCB                 | 185.82  | 6.99     | $192.81  | [DigiKey](https://www.digikey.com/OrderHistory/ReviewOrder/9910000352593640)           |
+| 1        | Junction Box for Electronics       | 24.99   | 0.00     | $24.99   | [Amazon](https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/B08B5QN2LS) |
+| 1        | Gravity Analog pH Kit              | 72.99   | 10.95    | $83.94   | [Atlas Scientific](https://atlas-scientific.com/kits/surveyor-analog-ph-kit/)          |
+| 1        | Gravity Analog Temperature Kit     | 38.99   | 0.00     | $38.99   | [Atlas Scientific](https://atlas-scientific.com/kits/surveyor-rtd-analog-kit/#)        |
+| 3        | Peristaltic Pumps               | 102.99  | 13.40    | $349.17  | [Atlas Scientific](https://atlas-scientific.com/kits/ezo-pmp-kit/)                     |
+|          | **Total**                          |         |          | **$932.90** |                                                                                        |
+
+
+
+
 # Improvements and Analysis: 
 - GPIO pins were not mapped ideally on the PCB, the USB to serial FTDI did not work. Strapping pins were mapped to LEDs and were pulled low accidentally GPIO 12-15 this means the GPIOs would alter the boot state and cause problem because they were not high or low like they should have been at the time of programming. 
 - There are two analog to digital converter channels and one of them is not recommended to be used in tandem with WIFI ADC channel 1. This is the channel I used for my on board analog input of pH and temperature, later I decided to use GPIO 5 and 6 which were not laid out for this purpose, they did provide more accurate measurements. 
+
 
 [// ADD picture of basil in bucket connected to system]: #
