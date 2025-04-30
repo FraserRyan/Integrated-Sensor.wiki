@@ -25,6 +25,7 @@ Below is a 24 hour graph of the relevant parameters: at this time the sensor was
 # Waterproofing Hardware
 ![SensorBox](https://github.com/user-attachments/assets/f9012133-a5c5-4e14-acfb-26972537a012)
 - I choose to put the electronics in this junction box so they could withstand the environment. I used conduit with cotton balls to make a crude filter to the outside environment, the humidity inside the box is still high.
+
 https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/B08B5QN2LS
 
 [// ADD picture of basil in bucket connected to system]: #
