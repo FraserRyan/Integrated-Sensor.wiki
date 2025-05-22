@@ -13,3 +13,4 @@
 | 1        | Gravity Analog pH Kit              | 72.99   | 10.95    | $83.94   | [Atlas Scientific](https://atlas-scientific.com/kits/surveyor-analog-ph-kit/)          |
 | 1        | Gravity Analog Temperature Kit     | 38.99   | 0.00     | $38.99   | [Atlas Scientific](https://atlas-scientific.com/kits/surveyor-rtd-analog-kit/#)        |
 |          | **Total**                          |         |          | **$932.79** |                                                                                        |
+[Bill_of_Materials.csv](https://github.com/user-attachments/files/20400052/Bill_of_Materials.csv)
