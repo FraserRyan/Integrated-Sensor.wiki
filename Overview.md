@@ -46,7 +46,7 @@
 # Related projects
 - Thank you Robert Fernec for the awesome ESP32 tutorial I used to lay out the MCU and peripherals. I highly recommend his tutorials. 
 https://www.youtube.com/watch?v=KWIzhbQaZZk
-
+- Kyle Gabriel uses similar sensors to make a hydroponic system with Nutrient Film Technique which uses Rasperry pi with an interesting approach: https://kylegabriel.com/projects/2020/06/automated-hydroponic-system-build.html
 
 [// ADD related projects or future goals]: #
 [// ADD example pH EC recommendations for basil or explanations for people who may not know]: #
