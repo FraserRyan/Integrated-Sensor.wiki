@@ -29,16 +29,15 @@
 
 - Conductivity and pH are measured and adjusted to create the ideal solution for plants or other liquid. Peristaltic pumps provide feedback to the system to increase the fertilizer level and raise or lower pH with acid or base to be within the set range from the website https://roboticsensingproject.org/  Ambient temperature and humidity are measured and recorded with measurements graphed on the website. The data can be exported as a CSV or visualized on the website.
 
-- The device adjusts and maintains tap water for 3 healthy Basil plants with well developed roots.
-
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab" alt="24 Hour Graphs" />
 </div>
  
 
 # Hydroponics
-- As a proof of concept I used basil in a 5 gallon bucket to demonstrate the system dosing and see if it would be safe for real plants.
-- The system is safe and can keep plants like this alive and well. 
+- The device adjusts and maintains tap water for 3 healthy Basil plants with well developed roots.
+- As a proof of concept I grew Basil in a 5 gallon bucket to demonstrate the system dosing and determine safety for plants.
+- The system is safe and can keep plants happy and healthy.
 - A pump is used to circulate the water so it can be mixed and measured accurately.
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0ae3887c-79bc-4a3a-949e-2768e1589ec5" alt="Basil in System" />
