@@ -20,16 +20,6 @@
 
 - An equivalent devkit like this https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html would be a functional substitute.
 
-- This implementation measures pH and conductivity to create the ideal solution for plants or anything else. It then provides feedback with peristaltic pumps to the system to adjust the fertilizer level and pH with acid or base to be within the set range from the website https://roboticsensingproject.org/ It also measures ambient temperature and humidity and records all measurements on graphs on the website. The data can be exported as a CSV or visualized on the website.
-It has been graphed separately on excel here:
-
-- At this time the sensor was adjusting tap water with 3 basil plants with well developed roots. I hope to understand these trends by observing more data over time.
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab" alt="24 Hour Graphs" />
-</div>
- 
-
 # Waterproofing Hardware
 <div align="center">
   <img src="https://github.com/user-attachments/assets/f9012133-a5c5-4e14-acfb-26972537a012" alt="Basil in System" />
@@ -37,8 +27,16 @@ It has been graphed separately on excel here:
 
 - I put the electronics in a junction box so they could withstand the environment. I used conduit with cotton balls to make a crude filter to the outside environment, the humidity inside the box is still high.
 
-https://www.amazon.com/QILIPSU-Stainless-285x195x130mm-Waterproof-Electrical/dp/B08B5QN2LS
-# Hydroponic Victims
+- Conductivity and pH are measured and adjusted to create the ideal solution for plants or other liquid. Peristaltic pumps provide feedback to the system to increase the fertilizer level and raise or lower pH with acid or base to be within the set range from the website https://roboticsensingproject.org/  Ambient temperature and humidity are measured and recorded with measurements graphed on the website. The data can be exported as a CSV or visualized on the website.
+
+- The device adjusts and maintains tap water for 3 healthy Basil plants with well developed roots.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7da55776-103a-4719-a296-c0a4915391ab" alt="24 Hour Graphs" />
+</div>
+ 
+
+# Hydroponics
 - As a proof of concept I used basil in a 5 gallon bucket to demonstrate the system dosing and see if it would be safe for real plants.
 - The system is safe and can keep plants like this alive and well. 
 - A pump is used to circulate the water so it can be mixed and measured accurately.
